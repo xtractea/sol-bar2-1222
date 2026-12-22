@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/xtractea/sol-bar2-1222-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard)
-[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/xtractea/sol-bar2-1222-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/xtractea/sol-bar2-1222/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/xtractea/sol-bar2-1222/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
 
 # Defensive Majors, Volatility-Targeted — Solana 1H Bars
 
